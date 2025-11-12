@@ -56,7 +56,9 @@ public class Main {
 
                 case 2 -> {
                     List<Anime> lista = dao.listar();
+                    System.out.println(lista.size());
                     lista.forEach(System.out::println);
+
                 }
 
                 case 3 -> {

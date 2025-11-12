@@ -3,43 +3,40 @@ package org.example.model;
 import jakarta.persistence.*;
 
 @Entity
-@Table(name = "dataset")
+@Table(name = "anime_data")
 public class Anime {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
-
     @Column(name = "title")
     private String title;
 
     @Column(name = "score")
-    private double score;
+    private Double score;
 
     @Column(name = "genres")
     private String genres;
 
     @Column(name = "episodes")
-    private double episodes;
+    private Double episodes;
 
     @Column(name = "synopsis")
     private String synopsis;
 
     @Column(name = "popularity")
-    private int popularity;
+    private Integer popularity;
 
     @Column(name = "members")
-    private int members;
+    private Integer members;
 
     @Column(name = "studios")
     private String studios;
 
     @Column(name = "year")
-    private double year;
+    private Double year;
 
     public Anime() {}
 
-    public Anime(String title, double score, String genres, double episodes,
+    public Anime(String title, Double score, String genres, double episodes,
                  String synopsis, int popularity, int members, String studios, double year) {
         this.title = title;
         this.score = score;
